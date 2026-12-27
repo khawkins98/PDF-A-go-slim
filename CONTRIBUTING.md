@@ -14,7 +14,7 @@ Open an issue at https://github.com/khawkins98/PDF-A-go-slim/issues. Useful deta
 ## Proposing changes
 
 1. Fork and branch off `main`.
-2. `npm install`, `npm run dev`, `npm test`. Tests run in Node (no jsdom, no DOM APIs).
+2. Use Node.js 26 (`nvm install`), then run `npm ci`, `npm run dev`, `npm test`. Tests run in Node (no jsdom, no DOM APIs).
 3. Single test: `npx vitest run test/engine/dedup.test.js`.
 4. Open a draft PR while you iterate.
 

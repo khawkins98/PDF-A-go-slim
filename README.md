@@ -54,8 +54,10 @@ The retro is a thin veneer. Underneath it's a standard Vite app with system font
 
 ## Quick Start
 
+Use Node.js 26 to match the Pages build. With nvm, run `nvm install` in the project directory to select the version in `.nvmrc`.
+
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
